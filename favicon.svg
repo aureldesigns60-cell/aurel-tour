@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Aurel</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E8A53A"/>
+    </linearGradient>
+    <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE7AE" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFE7AE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E6"/>
+      <stop offset="1" stop-color="#FFE7AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#14151A"/>
+  <!-- An arched doorway: the outer arch is the house, the lit opening is the way in. -->
+  <path d="M136 404V236a120 120 0 0 1 240 0v168z" fill="url(#gold)"/>
+  <path d="M206 404V262a50 50 0 0 1 100 0v142z" fill="url(#glow)"/>
+  <path d="M206 404l-52 44h204l-52-44z" fill="url(#spill)"/>
+</svg>

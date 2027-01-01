@@ -1,0 +1,5 @@
+{ "perStep": 60, "count":      421, "sets": [
+  { "name": "wide", "width": 1920, "height": 1080 },
+  { "name": "wide-sm", "width": 1280, "height": 720 },
+  { "name": "tall", "width": 810, "height": 1080 }
+] }
